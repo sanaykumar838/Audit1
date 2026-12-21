@@ -233,9 +233,7 @@
       if (rec.money_total !== null && rec.money_sum > 0 && rec.money_sum !== rec.money_total) {
         add('L-5.7', 'MINOR', D.SRC_DC, 'অর্থ ব্যবহারের পরিকল্পনা', `অর্থ ব্যবহারের মোট ${U.tkBn(rec.money_total)} টাকা লেখা, কিন্তু খাতগুলোর যোগফল ${U.tkBn(rec.money_sum)} টাকা।`, 'খাতগুলোর অঙ্ক ও মোট মিলিয়ে সংশোধন করুন।');
       }
-      if (rec.district && rec.perm_district && !U.sameDistrict(rec.district, rec.perm_district)) {
-        notes.push('বর্তমান ও স্থায়ী ঠিকানা ভিন্ন জেলায় (অভ্যন্তরীণ অভিবাসী পরিবার — শুধু প্রেক্ষাপট)');
-      }
+    // ভিন্ন জেলার নোট আপাতত বন্ধ (perm_district-এ উপজেলা/ভুল লেভেল আসলে মিথ্যা অমিল দেখায়)
     });
 
     // Module 9: N-1, E-1..E-4, F-1, T-1, NM-1, AC-1
