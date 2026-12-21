@@ -1,5 +1,5 @@
 (() => {
-  const VER = '1.22.3';
+  const VER = '1.22.4';
   const FILES = ['src/data.js', 'src/utils.js', 'src/rules.js', 'src/ui.js'];
 
   // Re-tapping bookmarklet when already running: restore popup immediately
