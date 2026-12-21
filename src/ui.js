@@ -781,7 +781,6 @@ ${otherMems.length ? `<div style="border:1px solid #9aa3ad;background:#f6f7f9;bo
 <div style="background:#fffbeb;border:1px solid #fde68a;border-radius:9px;padding:8px 10px;margin-bottom:8px;font-size:11.5px;color:#78350f">
 <div style="font-weight:700;margin-bottom:3px">ℹ️ অতিরিক্ত নোট</div>
 ${batchNotes.map(n => `<div style="margin-bottom:3px">• <b>${U.esc(n)}</b></div>`).join('')}
-${notes.map(n => `<div style="margin-bottom:2px">• ${U.esc(n)}</div>`).join('')}
 </div>` : '';
 
       const snap = U.getSnap();
