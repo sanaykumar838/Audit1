@@ -1,5 +1,5 @@
 (() => {
-  const VER = '1.22.2';
+  const VER = '1.22.3';
   const FILES = ['src/data.js', 'src/utils.js', 'src/rules.js', 'src/ui.js'];
 
   // Re-tapping bookmarklet when already running: restore popup immediately
@@ -12,8 +12,8 @@
 
   const curSrc = (document.currentScript && document.currentScript.src) || '';
   const detectedBase = curSrc ? curSrc.replace(/audit\.js(\?.*)?$/i, '') : '';
-  const BASE_PRIMARY = detectedBase || 'https://cdn.jsdelivr.net/gh/sanaykumar838/Audit@main/';
-  const BASE_FALLBACK = 'https://raw.githubusercontent.com/sanaykumar838/Audit/main/';
+  const BASE_PRIMARY = detectedBase || 'https://cdn.jsdelivr.net/gh/sanaykumar838/Audit1@main/';
+  const BASE_FALLBACK = 'https://raw.githubusercontent.com/sanaykumar838/Audit1/main/';
 
   const KN = window.__KN__ = {
     ver: VER,
