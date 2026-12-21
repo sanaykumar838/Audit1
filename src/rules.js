@@ -412,7 +412,7 @@
       if (!addrRest.length) add('A-1', 'MINOR', D.SRC_DC, 'ঠিকানা, মোবাইল ও ব্যাংক হিসাব', `বর্তমান ঠিকানা অসম্পূর্ণ — শুধু '${addrText || 'ফাঁকা'}' লেখা; গ্রাম/পাড়া/বাড়ির পরিচয় নেই।`, 'গ্রাম/মহল্লা, পাড়া ও বাড়ির পরিচয় যোগ করে ঠিকানা সম্পূর্ণ করুন।');
       const eduMoney = rec.money_items.filter(([lab]) => /শিক্ষা/.test(lab || '')).reduce((s, [, a]) => s + (a || 0), 0);
       const hasPupil = rec.members.some(x => x.student === true || (['child', 'grandchild', 'sibling_child'].includes(x.rel) && x.age !== null && x.age <= 25));
-      if (eduMoney > 0 && rec.members.length > 0 && !hasPupil) {
+      if (eduMoney > 500 && rec.members.length > 0 && !hasPupil) {
         add('X-5', 'MINOR', D.SRC_HH, 'অর্থ ব্যবহারের পরিকল্পনা', `অর্থ ব্যবহারের পরিকল্পনায় 'সন্তানের শিক্ষা' খাতে ${U.tkBn(eduMoney)} টাকা, অথচ সদস্য-তালিকায় কোনো সন্তান বা শিক্ষার্থী নেই।`, 'আবেদনকারীর সাথে কথা বলে খাতটি নিশ্চিত করুন; প্রয়োজনে সংশোধন করুন।');
       }
     });
